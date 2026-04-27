@@ -10,7 +10,7 @@
       0,
       function () {
         let [e, l] = (0, a.useState)(!1),
-          r = "8cDJXrf3rD9G8wsUwLm4ghJy2jBnBU6CfgECuL7opump",
+          r = "abcd",
           s = async () => {
             try {
               (await navigator.clipboard.writeText(r),
@@ -118,7 +118,7 @@
                   className: "flex flex-wrap items-center justify-center gap-3",
                   children: [
                     (0, t.jsx)("a", {
-                      href: "https://dexscreener.com/solana/8cDJXrf3rD9G8wsUwLm4ghJy2jBnBU6CfgECuL7opump",
+                      href: "https://dexscreener.com/solana/abcd",
                       target: "_blank",
                       rel: "noopener noreferrer",
                       className:
@@ -127,21 +127,14 @@
                       children: "BUY $ALIENTRUMP",
                     }),
                     (0, t.jsx)("a", {
-                      href: "https://x.com/AlienTrump_Sol",
+                      href: "https://x.com/alientrumpX",
                       target: "_blank",
                       rel: "noopener noreferrer",
                       className:
                         "social-btn px-5 py-3 border border-[#D4AF37]/65 text-[#D4AF37] font-bold rounded-lg text-sm uppercase tracking-wider",
                       children: "X (Twitter)",
                     }),
-                    (0, t.jsx)("a", {
-                      href: "https://t.me/alientrump_sol",
-                      target: "_blank",
-                      rel: "noopener noreferrer",
-                      className:
-                        "social-btn px-5 py-3 border border-[#D4AF37]/65 text-[#D4AF37] font-bold rounded-lg text-sm uppercase tracking-wider",
-                      children: "Community",
-                    }),
+                   
                   ],
                 }),
               ],
